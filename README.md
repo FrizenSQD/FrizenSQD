@@ -1,12 +1,12 @@
-- 👋 Hi, I’m @FrizenSQD
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Тимур Тугарин · FrizenSQD
 
-<!---
-FrizenSQD/FrizenSQD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Разрабатываю веб-приложения на TypeScript и Python. Здесь можно попробовать четыре проекта прямо в браузере.
+
+| Демоверсия | Что попробовать |
+| --- | --- |
+| [Aether Core Pro](https://frizensqd.github.io/portfolio-suite/aether-core/) | Собрать рабочую станцию и проверить совместимость компонентов по 15 правилам |
+| [KoreAI](https://frizensqd.github.io/portfolio-suite/kore-ai/) | Найти ответ в документах и открыть абзац с подсветкой источника |
+| [Kore Studio](https://frizensqd.github.io/portfolio-suite/kore-studio/) | Оценить проект и проследить путь заявки в CRM |
+| [NordRoast](https://frizensqd.github.io/portfolio-suite/nord-roast/) | Изменить рецепт кофе и собрать заказ на самовывоз |
+
+Демонстрационные приложения используют тестовые данные. Заявки и платежи не отправляются.
